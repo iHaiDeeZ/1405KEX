@@ -1,0 +1,26 @@
+Root-success evidence - run mxyz315m-q65gno7ws4 (MERIDIAN v157 loader)
+Firmware: PS4 14.05; loader v157 / env155 code / oob106; mode: root-only (no HEN)
+Window: 2026-12-22 20:23:35 - 20:23:41 local (Asia/Riyadh)
+Source: results.log (sanitized excerpt)
+
+This is the live validation of the final static MERIDIAN loader (v157): no CSS
+animations, no loader DOM writes during the chain/KQ window; rows resolve only
+at the final result. Root was verified with real syscalls and the live sys585
+probe returned 0.
+
+2026-12-22T20:23:35  CHAIN-DONE S1-H0=0x202249400 S2-H1=0x202432e80 cap=16 size=2 strIdx=39 s4len=108 hugeLen=53756704 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:35  HEN1405-PIVOT SETUP-OK view=0x203508130 math=0x200e99980 web=0x82b740000 arena=0x204e00000 mImplOff=0x10 mDataOff=0x10 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:35  HEN1405-PERSIST SMOKE alloc=1 errnoCall=1 scMmap=1 scMunmap=1 close=1 errno=9 => READY rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:35  HEN1405 MEM READY stages=7 groups=7 abs=22848 abBytes=2924544 keep=6 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:35  HEN1405 TRIM chain graphs before={"stages":7,"groups":7,"abs":22848,"abBytes":2924544,"keep":6} after={"stages":0,"groups":0,"abs":0,"abBytes":0,"keep":0} heapMB=null->null hitString=1 gc=0 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:35  HEN1405 OOB LOAD dry=1 kq=1 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:39  HEN1405 OOB LOAD dry=0 root=1 kq=1 autohenpatch=1 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:41  HEN1405 OOB KQ KARW R fd_ofiles=0xffff815e78bd5898 fakeFd=19 fd_ofiles_entry=0xffff815e78bd5930 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:41  HEN1405 OOB KQ KARW R/W ok=1 fd_ofiles[19]=installed fdp=0xffff815e78bd5800 td=0xffff815e78757210 kbase=0xffffffff849f0000 kbaseAlign=1 cr0raw=0x80050000 cr4=0x407f0 cr3=0x856c000 crit=0x0 flag=0x0 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:41  HEN1405 OOB KQ REPAIR ok=1 pipeFile=0xffff815c17266b78 pipe=0xffff815e78c51d50 legit=0xffff815c17261d80 headBefore=0xffff815e78c60200 headBeforeOk=1 headAfter=0xffff815e78c60200 others=0 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:41  HEN1405 OOB JAILBREAK ok=1 ucred=0xffff815e78b5c600 tdUcred=same prison=0xffffffff86c4c110 rootvnode=0xffff815c16348000 uid=0 auth=0x3801000000000013 caps=all rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:41  HEN1405 OOB KQ RESTORED fd_ofiles[19]=0 fdp=0xffff815e78bd5800 td=0xffff815e78757210 kbase=0xffffffff849f0000 repair=1 closed=1 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:41  HEN1405 OOB SYS585 sandboxed=0 raw=0 sys253=0 (585 = fd_rdir != rootvnode) rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:41  HEN1405 OOB ROOT uid=0 euid=0 pid=66 sb585=0 sb253=0 jail=1 kqClosed=1 ok=1 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:41  HEN1405 OOB ROOT SUMMARY ok=1 uid=0 euid=0 pid=66 sb585=0 sb253=0 jail=1 kqClosed=1 SYS585_SANDBOXED=0 GETUID0=1 rid=mxyz315m-q65gno7ws4
+2026-12-22T20:23:41  HEN1405 ROOT OK uid=0 euid=0 pid=66 jail=1 kqClosed=1 sandbox585=0 sandbox253=0 (NOT sandboxed at sys585) -> uid=0 root access; CLOSE AND REOPEN BROWSER before another attempt rid=mxyz315m-q65gno7ws4

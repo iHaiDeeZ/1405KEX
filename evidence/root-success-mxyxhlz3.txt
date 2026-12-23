@@ -1,0 +1,33 @@
+Root-success evidence - run mxyxhlz3-h9vijswlb7
+Firmware: PS4 14.05; build: env153 / oob106; mode: root-only (no HEN)
+Window: 2026-12-22 19:38:53 - 19:39:00 local (Asia/Riyadh)
+Source: results.log (excerpt; sanitized; run ID retained)
+
+Note: this run was made with env153, before the post-KQ sys585/253 probe and the
+MERIDIAN loader. The later v157 loader run (root-success-mxyz315m.txt) is the
+live validation of the final loader and of sys585=0.
+
+2026-12-22T19:38:53  CHAIN-DONE S1-H0=0x200d7f200 S2-H1=0x2019ea600 cap=16 size=2 strIdx=56 s4len=108 hugeLen=26622080 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:38:53  HEN1405-PIVOT SETUP-OK view=0x20241c130 math=0x200725420 web=0x834e84000 arena=0x203500000 mImplOff=0x10 mDataOff=0x10 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:38:53  HEN1405-PERSIST SMOKE alloc=1 errnoCall=1 scMmap=1 scMunmap=1 close=1 errno=9 => READY rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:38:53  HEN1405 MEM READY stages=7 groups=7 abs=22848 abBytes=2924544 keep=6 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:38:53  HEN1405 TRIM chain graphs before={"stages":7,"groups":7,"abs":22848,"abBytes":2924544,"keep":6} after={"stages":0,"groups":0,"abs":0,"abBytes":0,"keep":0} heapMB=null->null hitString=1 gc=0 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:38:53  HEN1405 OOB LOAD dry=1 kq=1 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:38:53  HEN1405 OOB RETURN ok=1 dry=1 kq=1 kqPrefLight=1 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:38:57  HEN1405 OOB LOAD dry=0 root=1 kq=1 autohenpatch=1 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ STAGE1 LEAK kbase=0xffffffffc7824000 kq=0xffffe91038ca1c00 rbp=0xffffff8074dab760 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ KARW R fd_ofiles=0xffffe9103882b698 fakeFd=19 fd_ofiles_entry=0xffffe9103882b730 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ KARW R/W ok=1 fd_ofiles[19]=installed fdp=0xffffe9103882b600 td=0xffffe91038133210 kbase=0xffffffffc7824000 kbaseAlign=1 cr0raw=0x80050000 cr4=0x407f0 cr3=0xb398000 crit=0x0 flag=0x0 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ STAGE2 pfd=0xffffe9103882b600 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ REPAIR ok=1 pipeFile=0xffffe910072e2d18 pipe=0xffffe910389bd0c0 legit=0xffffe910075cc100 headBefore=0xffffe91038ca1c00 headBeforeOk=1 headAfter=0xffffe91038ca1c00 others=0 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ STAGE3 fd_ofiles=0xffffe9103882b698 fd_ofileflags=0xffffe9103882b738 nfiles=20 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB ROOT uid=0 euid=0 pid=68 jail=1 kqClosed=1 ok=1 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB ROOT SUMMARY ok=1 uid=0 euid=0 pid=68 jail=1 kqClosed=1 GETUID0=1 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ STAGE4 flagsQ=0x0 needClear=0 t4=0 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB RETURN ok=1 kq=1 kqKbase=0xffffffffc7824000 kqAddr=0xffffe91038ca1c00 kqRepair=1 kqClosed=1 root=1 rootOk=1 uid=0 euid=0 pid=68 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ EXACT pairs=1 ready=1 x=3 y=67 xa=0xffffe91038ca1a00 ya=0xffffe91038ca1c00 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ STAGE5 installed fd=19 flags19=0 t5=0 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 ROOT OK uid=0 euid=0 pid=68 jail=1 kqClosed=1 -> uid=0 root access; CLOSE AND REOPEN BROWSER before another attempt rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB JAILBREAK ok=1 ucred=0xffffe91038378000 tdUcred=same prison=0xffffffffc9a80110 rootvnode=0xffffe91007010988 uid=0 auth=0x3801000000000013 caps=all rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ CLOSE kqFd=12 pipe=9,10 ok=1 rid=mxyxhlz3-h9vijswlb7
+2026-12-22T19:39:00  HEN1405 OOB KQ RESTORED fd_ofiles[19]=0 fdp=0xffffe9103882b600 td=0xffffe91038133210 kbase=0xffffffffc7824000 repair=1 closed=1 rid=mxyxhlz3-h9vijswlb7

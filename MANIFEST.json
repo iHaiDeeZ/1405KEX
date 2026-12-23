@@ -1,0 +1,178 @@
+{
+  "package": "disclosure_1405_root_2026-12-22",
+  "title": "PS4 14.05 WebKit FontCascadeFonts UAF -> kernel read/write -> uid=0 root",
+  "prepared_at": "2026-12-22T20:25:46",
+  "firmware": "PS4 14.05",
+  "loader": "MERIDIAN v157 root loader (one button, static during run, automatic session freshness)",
+  "versions": {
+    "root_evidence": [
+      "env153",
+      "env154",
+      "v157/MERIDIAN"
+    ],
+    "package_source": "env157 page / env155 code / oob106"
+  },
+  "root_runs": [
+    {
+      "rid": "mxyz315m-q65gno7ws4",
+      "local_time": "2026-12-22T20:23:35+03:00..2026-12-22T20:23:41+03:00",
+      "result": "uid=0 euid=0 pid=66 sb585=0 jail=1 kqClosed=1 ok=1; ROOT OK"
+    },
+    {
+      "rid": "mxyxhlz3-h9vijswlb7",
+      "local_time": "2026-12-22T19:38:53+03:00..2026-12-22T19:39:00+03:00",
+      "result": "uid=0 euid=0 pid=68 jail=1 kqClosed=1 ok=1; ROOT OK"
+    },
+    {
+      "rid": "mxyxsxd1-mi6416a2vbo",
+      "local_time": "2026-12-22T19:47:36+03:00..2026-12-22T19:47:49+03:00",
+      "result": "uid=0 euid=0 pid=73 sb585=0; ROOT OK"
+    }
+  ],
+  "scope": {
+    "hen": false,
+    "goldhen": false,
+    "root_only": true,
+    "sys585_live_confirmed": 0,
+    "loader_live_tested": true
+  },
+  "trial_audit": {
+    "env150_151": {
+      "chain": 20,
+      "done": 6,
+      "root_starts": 6,
+      "root_ok": 1
+    },
+    "env153": {
+      "chain": 3,
+      "done": 1,
+      "root_ok": 1
+    },
+    "env154": {
+      "chain": 7,
+      "done": 3,
+      "root_ok": 1
+    },
+    "v155": {
+      "chain": 22,
+      "done": 3,
+      "root_ok": 0
+    },
+    "v157": {
+      "chain": 3,
+      "done": 1,
+      "root_ok": 1
+    }
+  },
+  "files": [
+    {
+      "path": "evidence/chain-stage-summary.md",
+      "bytes": 2514,
+      "sha256": "d10c40392015a754bb3433aca73c7b629baa74296d4e6d41dbf8e064b1f42e66"
+    },
+    {
+      "path": "evidence/loader-ui.md",
+      "bytes": 3272,
+      "sha256": "50971eac7b47826a1341d78c6fd243517993b8bfe353d6b3d37ef83d3b5e3cad"
+    },
+    {
+      "path": "evidence/root-kq-reliability.md",
+      "bytes": 4350,
+      "sha256": "5dcb10a7cbb594f8dd36638a606f4cdba47dc70cc1c0709a1d77042a2d74059b"
+    },
+    {
+      "path": "evidence/root-success-mxyxhlz3.txt",
+      "bytes": 3895,
+      "sha256": "da9ee33d878edaf0fbb79d5e271502e9c1567a974d7495d8eade2e7f02b99679"
+    },
+    {
+      "path": "evidence/root-success-mxyz315m.txt",
+      "bytes": 3103,
+      "sha256": "997ac85d15f61b3e97d2b2c8059003920c5e7f5c9badcd6e8453aee28009ba58"
+    },
+    {
+      "path": "evidence/sys585-is_in_sandbox.md",
+      "bytes": 2982,
+      "sha256": "16ea342566b334b32991c627a21c25e435a5897c9c223eeef056f2926e851de6"
+    },
+    {
+      "path": "evidence/tested-environment.md",
+      "bytes": 990,
+      "sha256": "282bf39c5779d26da7a871580bb717f1af9cf1b44398b63a67fc24d12da2802d"
+    },
+    {
+      "path": "evidence/trial-audit-v155-v157.md",
+      "bytes": 2338,
+      "sha256": "a4e7ca19b25020cebdd461cf5e48b0640f4a2ece467800e8abdcae44985224ea"
+    },
+    {
+      "path": "EXCLUDED_FILES.md",
+      "bytes": 2341,
+      "sha256": "e881e24e91a953a38ff3db42a3e6586fd761bf68d8508c56eb778d40dfc450a3"
+    },
+    {
+      "path": "HACKERONE_SUBMISSION_DRAFT.md",
+      "bytes": 5940,
+      "sha256": "16b342311aec8f51ce4fae9c6d7538d06c875c7f8a121152469eb02142468aac"
+    },
+    {
+      "path": "poc/fuzz/hen1405_sc.js",
+      "bytes": 820,
+      "sha256": "09313718d9900b72b42d679e5a58aa478d4d79e76f54c8cce7fe7327089cebf9"
+    },
+    {
+      "path": "poc/fuzz/routeoob1405.js",
+      "bytes": 199657,
+      "sha256": "d44c26758eab4790d38ff059b72f43ebadba36c00bb30cdbe9b6a9088384fe43"
+    },
+    {
+      "path": "poc/index.html",
+      "bytes": 203780,
+      "sha256": "c079258fc54cbbe17394880e5b998f9b3b7f1f84e233b0819e67aeff09f8b703"
+    },
+    {
+      "path": "poc/meridian/fonts/test.ttf",
+      "bytes": 1045956,
+      "sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404"
+    },
+    {
+      "path": "poc/meridian/meridian1405.js",
+      "bytes": 106031,
+      "sha256": "bfab83388cf185214995455ee6a79a1818cba03624dd044271ab345df6807d85"
+    },
+    {
+      "path": "poc/README.md",
+      "bytes": 4551,
+      "sha256": "4d31bf366021bab2c1ba0bd103777849bae2f64df75b559c9c017e2da6302b23"
+    },
+    {
+      "path": "poc/serve.py",
+      "bytes": 3579,
+      "sha256": "4bb3318c441ce40b446d63b43f5cafdda5c4241d782eb46c87a4df867afe387b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4738,
+      "sha256": "ecd7c92e1bd87b4f5fba95db99cacd65b838705a3a9ddf203f605aebebeaf1fe"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 20496,
+      "sha256": "2d796c53857ab3bcd91b4681608cf45b2303087b901b897b88f30ed7d717407e"
+    },
+    {
+      "path": "SANITIZATION.md",
+      "bytes": 4396,
+      "sha256": "ef78e09b1afec4400b8590107dfb9c0b88e973e884803751a7e12bccbfeeaafc"
+    }
+  ],
+  "totals": {
+    "files": 20,
+    "bytes": 1625729
+  },
+  "zip": {
+    "name": "PS4-1405-ROOT-disclosure-2026-12-22-v157.zip",
+    "sha256_file": "PS4-1405-ROOT-disclosure-2026-12-22-v157.zip.sha256",
+    "verification_json": "disclosure_1405_root_zip_verification.json"
+  }
+}
